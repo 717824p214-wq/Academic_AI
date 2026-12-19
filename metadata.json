@@ -1,0 +1,8 @@
+{
+  "name": "EduGen Faculty - Academic Content & Assessment Platform",
+  "description": "AI-Powered Academic Content, Assessment and Question Generation System for higher education faculty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
